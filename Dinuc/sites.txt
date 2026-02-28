@@ -1,0 +1,4 @@
+# sites.txt - Multi-site configuration for dinucleotide_site.sh
+# Format: SITE_NAME<TAB>/full/path/to/SITE_NAME_regions.bed
+# Lines starting with # are ignored
+TP53	/cluster/projects/pughlab/projects/CHARM/LFS/dinucleotide/TP53_regions.bed

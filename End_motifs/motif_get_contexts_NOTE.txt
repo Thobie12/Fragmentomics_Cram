@@ -1,0 +1,6 @@
+# file: motif_get_contexts.R
+# NO CHANGES REQUIRED
+# This script operates purely on fasta_5.bed and fasta_3.bed files
+# which are now produced from single-end BED instead of BEDPE.
+# The sequence extraction and motif counting logic is format-agnostic.
+# Use the original motif_get_contexts.R from pughlab/fragmentomics unchanged.
